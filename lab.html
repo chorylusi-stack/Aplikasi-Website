@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sehat Selalu | Pemeriksaan Lab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🧬 Pemeriksaan Laboratorium</h1>
+    <p>Periksa kondisi kesehatan Anda dengan hasil akurat</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Beranda</a>
+    <a href="layanan.html" class="active">Layanan</a>
+    <a href="artikel.html">Artikel</a>
+    <a href="kontak.html">Kontak</a>
+  </nav>
+
+  <section>
+    <h2>Pemeriksaan Laboratorium</h2>
+    <p>
+      Kami menyediakan layanan pemeriksaan kesehatan lengkap untuk memantau kondisi tubuh Anda.
+    </p>
+
+    <h3>Jenis Pemeriksaan:</h3>
+    <ul>
+      <li>Pemeriksaan Darah Lengkap (CBC)</li>
+      <li>Tes Kolesterol & Gula Darah</li>
+      <li>Tes Urine & Feses</li>
+      <li>Pemeriksaan Fungsi Hati & Ginjal</li>
+    </ul>
+
+    <form onsubmit="alert('Terima kasih, pendaftaran pemeriksaan Anda telah dikirim!'); this.reset(); return false;">
+      <label>Nama:</label>
+      <input type="text" required>
+
+      <label>Email:</label>
+      <input type="email" required>
+
+      <label>Pilih Jenis Pemeriksaan:</label>
+      <select required>
+        <option value="">-- Pilih --</option>
+        <option>Darah Lengkap</option>
+        <option>Kolesterol & Gula Darah</option>
+        <option>Urine & Feses</option>
+        <option>Fungsi Hati & Ginjal</option>
+      </select>
+
+      <label>Tanggal Pemeriksaan:</label>
+      <input type="date" required>
+
+      <button type="submit">Daftar</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Sehat Selalu | Semua Hak Dilindungi</p>
+  </footer>
+
+</body>
+</html>

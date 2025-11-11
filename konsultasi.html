@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sehat Selalu | Konsultasi Dokter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>💊 Konsultasi Dokter</h1>
+    <p>Dapatkan saran medis dari dokter berpengalaman</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Beranda</a>
+    <a href="layanan.html" class="active">Layanan</a>
+    <a href="artikel.html">Artikel</a>
+    <a href="kontak.html">Kontak</a>
+  </nav>
+
+  <section>
+    <h2>Layanan Konsultasi Dokter</h2>
+    <p>
+      Anda bisa melakukan konsultasi langsung di klinik kami atau secara online melalui video call.
+      Dokter kami siap membantu dengan saran dan diagnosis awal yang akurat.
+    </p>
+
+    <h3>Jenis Konsultasi:</h3>
+    <ul>
+      <li>Dokter Umum</li>
+      <li>Dokter Spesialis</li>
+      <li>Konsultasi Online</li>
+    </ul>
+
+    <h3>Formulir Pendaftaran</h3>
+    <form onsubmit="alert('Terima kasih, pendaftaran konsultasi Anda telah dikirim!'); this.reset(); return false;">
+      <label>Nama:</label>
+      <input type="text" required>
+
+      <label>Email:</label>
+      <input type="email" required>
+
+      <label>Jenis Konsultasi:</label>
+      <select required>
+        <option value="">-- Pilih --</option>
+        <option>Dokter Umum</option>
+        <option>Dokter Spesialis</option>
+        <option>Konsultasi Online</option>
+      </select>
+
+      <label>Tanggal Konsultasi:</label>
+      <input type="date" required>
+
+      <button type="submit">Kirim</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Sehat Selalu | Semua Hak Dilindungi</p>
+  </footer>
+
+</body>
+</html>
